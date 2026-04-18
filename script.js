@@ -1,5 +1,5 @@
 // 1. Setup variables and paste your key here
-const apiKey = "cc7369944df567f4a3643646323f38e7";
+const apiKey = "e38eecbbf3fe3aaef2634a79a54d0224";
 const btn = document.getElementById("search-btn");
 const input = document.getElementById("city-input");
 
